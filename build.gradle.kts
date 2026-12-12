@@ -41,17 +41,18 @@ repositories {
 dependencies {
     compileOnly("org.jetbrains:annotations:24.0.1")
 
+    // Keeping 1.21.11 paper-api + Java 21 is fine; Java 21 bytecode runs on Paper 26.3 (Java 25)
     compileOnly("io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT")
     testImplementation("org.junit.jupiter:junit-jupiter:5.9.2")
 
     compileOnly("com.cjcrafter:mechanicscore:4.3.0-SNAPSHOT")
     compileOnly("com.cjcrafter:weaponmechanics:4.2.0-SNAPSHOT")
     compileOnly("com.cjcrafter:vivecraft:3.0.0")
-    compileOnly("com.github.retrooper:packetevents-spigot:2.8.0")
+    compileOnly("com.github.retrooper:packetevents-spigot:2.14.0") // was 2.8.0
     compileOnly("com.github.cryptomorin:XSeries:13.7.0")
-    compileOnly("com.cjcrafter:foliascheduler:0.7.5")
-    compileOnly("dev.jorel:commandapi-paper-core:11.1.0")
-    compileOnly("org.bstats:bstats-bukkit:3.0.1")
+    compileOnly("com.cjcrafter:foliascheduler:0.8.0")              // was 0.7.5
+    compileOnly("dev.jorel:commandapi-paper-core:12.1.0")          // was 11.1.0
+    compileOnly("org.bstats:bstats-bukkit:3.1.0")                  // was 3.0.1
 
     implementation("org.mariuszgromada.math:MathParser.org-mXparser:5.2.1")
 }
